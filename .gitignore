@@ -1,0 +1,6 @@
+artifacts/cache/
+artifacts/dump/
+artifacts/offline-cache/
+artifacts/offline-dump/
+__pycache__/
+*.pyc
